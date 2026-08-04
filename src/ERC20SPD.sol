@@ -44,6 +44,7 @@ contract ERC20SPD is
 
     //burn already exists in ERC20burnable
     //burnFrom already in ERC20Burnable
+
     function pause() public onlyRole(PAUSER_ROLE) {
         _pause();
     }
