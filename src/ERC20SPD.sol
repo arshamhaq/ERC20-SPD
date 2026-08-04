@@ -31,6 +31,12 @@ contract ERC20SPD is
         if (initialSupply == 0 || maximumSupply == 0) {
             revert("Initial supply cannot be 0");
         }
+        //checking role addresses are nonzero
+        if (
+            admin == address(0) || minter == address(0) || pauser == address(0)
+        ) {
+            revert("Role addresses cannot be 0");
+        }
         i_treasury = msg.sender;
         _mint(i_treasury, initialSupply);
         _grantRole(DEFAULT_ADMIN_ROLE, admin);

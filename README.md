@@ -181,7 +181,6 @@ cast send "$CONTRACT_ADDRESS_SEPOLIA" "transferFrom(address,address,uint256)" "$
 
 - This project is educational and has not been professionally audited.
 - OpenZeppelin Contracts supply the core ERC-20, cap, burn, pause, and access-control behavior.
-- Constructor role addresses are assumed to be correct and nonzero; the current contract does not validate them.
 - The configured owner address is assumed to match the deployment key.
 - The minter is trusted not to mint unexpectedly, although the immutable cap limits the maximum current supply.
 - The pauser is trusted to use emergency controls responsibly; pausing blocks transfers, minting, and burning.
